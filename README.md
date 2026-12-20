@@ -24,7 +24,7 @@
 I'm a BS Software Engineering graduate who ships **complete, deployed applications**, not notebook demos. I work across the MERN/PERN stack with TypeScript and Python, and what sets my work apart is integrating AI features that are built to be reliable: RAG pipelines, self-correcting agentic tool-calling loops, and schema-validated LLM outputs.
 
 - 🔭 **Open to opportunities:** Full-Stack (MERN / PERN) and AI-augmented engineering roles
-- 💼 **Experience:** AI Engineering Intern at **Developers Hub Corporation** (Jul – Sep 2025)
+- 💼 **Experience:** Software Engineer Intern at **Mercury Sols** (Nov 2026 – Present) · AI Engineering Intern at **Developers Hub Corporation** (Jul – Sep 2025)
 - 🎓 **Education:** BS Software Engineering, Khawaja Fareed University of Engineering and Information Technology
 - 🏅 **Certifications & Community:** Oracle Certified Foundations Associate · Microsoft Learn Student Ambassador (2023–2024)
 - 💬 **Ask me about:** Agentic LLM tool-calling, multilingual RAG, PostgreSQL + `pgvector`, TypeScript/Node.js backends, auth and role-based access control
@@ -33,6 +33,8 @@ I'm a BS Software Engineering graduate who ships **complete, deployed applicatio
 ---
 
 ## 🚀 Featured Projects
+
+- 🔧 **Fixit — AI Appliance Diagnosis App (Mercury Sols)** Building end to end during my internship: users describe or photograph a faulty appliance and get AI-guided troubleshooting. React Native + Expo frontend, Node.js/Express API, PostgreSQL, Google Gemini for diagnosis, OCR-based appliance identification, and voice dictation, with diagnosis history/management.
 
 <table>
   <tr>
@@ -83,6 +85,10 @@ I'm a BS Software Engineering graduate who ships **complete, deployed applicatio
 ---
 
 ## 💼 Experience
+
+**Software Engineer Intern — Mercury Sols** *(Nov 2026 – Present)*
+- Building Fixit, an AI-powered appliance diagnosis application, end to end with React Native, Expo, Node.js, Express, PostgreSQL and Google Gemini.
+- Features include AI troubleshooting, OCR-based appliance identification, voice dictation, diagnosis management, and API development.
 
 **AI Engineering Intern — Developers Hub Corporation** *(Jul 2025 – Sep 2025)*
 
