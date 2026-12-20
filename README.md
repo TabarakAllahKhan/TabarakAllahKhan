@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1D4ED8,100:06B6D4&height=190&section=header&text=Tabarak%20Allah%20Khan&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Full-Stack%20Software%20Engineer&descAlignY=57&descSize=18" alt="Tabarak Allah Khan — AI and Full-Stack Software Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1D4ED8,100:06B6D4&height=190&section=header&text=Tabarak%20Allah%20Khan&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20Full-Stack%20Software%20Engineer&descAlignY=57&descSize=18" alt="Tabarak Allah Khan — AI and Full-Stack Software Engineer" width="100%" />
 
 **I build complete, deployed applications with reliable AI features** —<br />
 backend architecture, APIs, databases, authentication, and polished frontends, end to end.
